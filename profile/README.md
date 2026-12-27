@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/images/trf-banner-dark-theme.png" alt="The Reliability Foundation Banner">
+</p>
+
+<h1 align="center">The Reliability Foundation</h1>
+
+<p align="center">
+  Building reliable systems through research, engineering, and collaboration.
+</p>
+
 # ◈ The Reliability Foundation
 
 > #### 🌐 Advancing the science and engineering of dependable systems through open research, collaborative innovation, and accessible engineering infrastructure. Where complex systems are understood, reliability is engineered, and knowledge is shared.
