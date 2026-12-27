@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/images/trf-banner-dark-theme.png" alt="The Reliability Foundation Banner">
+  <img src="assets/images/trf-banner-dark-theme-github.png" alt="The Reliability Foundation Banner">
 </p>
 
 <h1 align="center">The Reliability Foundation</h1>
