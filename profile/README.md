@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="assets/images/trf-banner-dark-theme-github.png" alt="The Reliability Foundation Banner" width="100%">
+  <img src="assets/images/trf-banner-dark-theme-github-final.png" alt="The Reliability Foundation Banner" width="100%">
 </p>
 
 **The Reliability Foundation (TRF)** is an open engineering and research initiative dedicated to advancing the principles, methodologies, and technologies that underpin **reliable, resilient, and trustworthy systems**. Where complex systems are understood, reliability is engineered, and knowledge is shared. The Foundation serves as a **collaborative ecosystem for research and experimentation**: a space to investigate engineering challenges, formulate new ideas, develop computational approaches, evaluate existing methodologies, and **build solutions together**. We encourage contributions spanning **theoretical research, software development, engineering experimentation, and real-world applications**.
