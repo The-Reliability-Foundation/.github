@@ -45,9 +45,7 @@ Whether you want to contribute code, propose a research direction, document a me
 ---
 
 <p align="center">
-  <strong>◈ THE RELIABILITY FOUNDATION</strong>
+  <strong>The Reliability Foundation</strong>
   <br/>
   <sub>OPEN ENGINEERING · OPEN RESEARCH · OPEN SOURCE</sub>
-  <br/><br/>
-  <em>Engineering systems that deserve to be trusted.</em>
 </p>
