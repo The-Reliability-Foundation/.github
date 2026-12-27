@@ -8,6 +8,10 @@ The Foundation serves as a **collaborative ecosystem for research and experiment
 
 **Reliability should not be proprietary knowledge. It should be an open engineering pursuit.**
 
+<img width="3456" height="1680" alt="image" src="https://github.com/user-attachments/assets/7cf8551b-7ae5-409e-b41a-f66b9fac9388" />
+
+<img width="3456" height="1756" alt="image" src="https://github.com/user-attachments/assets/e49bc895-72dc-4b2b-95a9-e46a33f167a8" />
+
 
 ## ⚙️ Areas of Exploration
 
